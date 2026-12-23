@@ -1,6 +1,6 @@
 # Apartment 3D
 
-The furniture editor opens at the latest furnished layout, with 33 placements and a 22-model asset library. Use **Walkthrough** for the eye-level tour. The editor saves each visitor's changes in their own browser. **Save a copy** downloads a self-contained HTML export with those edits.
+The furniture editor opens at the latest furnished layout, with 33 placements and a 23-model asset library. Use **Walkthrough** for the eye-level tour. The editor saves each visitor's changes in their own browser. **Save a copy** downloads a self-contained HTML export with those edits.
 
 ## GitHub Pages
 
